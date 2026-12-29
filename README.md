@@ -3,6 +3,12 @@
 **Chenchen Wang** · University of Chinese Academy of Sciences · [ORCID](https://orcid.org/0009-0005-4884-3861)  
 [Replication archive](https://github.com/chengqing198-lang/literary-syntactic-genomes-replication) · v1.1.0 · 29 December 2026 · MIT
 
+![Graphical Abstract — Literary Syntactic Genomes](assets/graphical_abstract.jpg)
+
+| Two-Millennia Series Overview | 中文科普一图读懂 |
+| :---: | :---: |
+| [![Syntactic Genomes Across Two Millennia](assets/two_millennia_overview.jpg)](assets/two_millennia_overview.jpg) | [![给两千年文本测序：句法基因组揭示了什么？](assets/chinese_summary_card.jpg)](assets/chinese_summary_card.jpg) |
+
 English narrators wrote shorter sentences over time, yet authors’ grammatical profiles diverged after 1914. Thirteen authors appeared on both sides of that divide. Changes in the writers represented accounted for most of the shift in cadence. Across the Chinese collection, classical particles declined earlier than the largest changes in modifier placement. Chapter 80 of *Hongloumeng* falls inside the range observed in 26 comparison works. A change in sentence structure alone cannot establish authorship.
 
 ## Quantitative linguistics · v1.1.0
