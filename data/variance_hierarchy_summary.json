@@ -1,0 +1,14 @@
+{
+  "track": "mechanism-econometrics",
+  "n_rows": 21383,
+  "n_groups": 2,
+  "between_group_variance_share_pct": 57.33,
+  "within_group_r2_ceilings": {
+    "era": 0.30192,
+    "author_cell": 0.549214,
+    "id": 0.604601
+  },
+  "coarse_to_fine_ceiling_lift_pp": 30.268,
+  "irreducible_same_finest_cell_floor_pct": 39.54,
+  "between_group_nuisance_r2_pct": null
+}
