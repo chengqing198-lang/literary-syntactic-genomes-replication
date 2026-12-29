@@ -6,6 +6,10 @@ import syntactic_genome_tokenizer as t
 import extract_witness_features as e
 
 class Replication(unittest.TestCase):
+    def test_ql(self):
+        import verify_ql_v1_1
+        verify_ql_v1_1.main()
+
     def test_full(self):
         v.main()
     def test_english(self):
