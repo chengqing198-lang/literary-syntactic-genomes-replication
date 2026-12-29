@@ -182,6 +182,8 @@ def vectors():
             assert fonts and all('TimesNewRoman' in f[3] for f in fonts)
 
 def main():
+    import verify_ql_v1_1
+    verify_ql_v1_1.main()
     count=sums()
     tokenizer()
     inventory()
