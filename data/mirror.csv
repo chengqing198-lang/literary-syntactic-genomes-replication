@@ -1,0 +1,7 @@
+domain,period,authors,metric,within,turnover,source
+English fiction,E3 to E4,13,sent_len_mean,0.09241738809646767,0.9075826119035321,"Anglophone fiction corpus (275 novels, 106 authors)"
+English fiction,E3 to E4,13,psi_cadence,0.06190316664314855,0.9380968333568515,"Anglophone fiction corpus (275 novels, 106 authors)"
+English fiction,E3 to E4,13,PC1,-0.2944307370535192,1.2944307370535193,"Anglophone fiction corpus (275 novels, 106 authors)"
+English fiction,E3 to E4,13,PC2,-0.6611414453623748,1.661141445362375,"Anglophone fiction corpus (275 novels, 106 authors)"
+Science,2016-2022 vs 2024-2026,4024,cadence,0.8827,0.11729999999999996,"Cross-domain scientific prose benchmark (55,841 author-paper links)"
+Science,2016-2022 vs 2024-2026,4024,lexical,0.9112,0.08879999999999999,"Cross-domain scientific prose benchmark (55,841 author-paper links)"
