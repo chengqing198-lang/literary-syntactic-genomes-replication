@@ -575,6 +575,10 @@
     "trend": 506,
     "work_metrics": 811,
     "zh_centroid_features": 7497,
-    "zh_distances": 72
+    "zh_distances": 72,
+    "ql_chinese_progression": 79,
+    "ql_held_out_losses_literary": 154,
+    "ql_piotrowski_altmann_fits": 36,
+    "ql_piotrowski_altmann_intervals": 180
   }
 }
