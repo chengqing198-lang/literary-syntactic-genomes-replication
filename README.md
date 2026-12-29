@@ -1,9 +1,21 @@
 # Lexicon-blind syntactic genomes decouple lexical reform from grammatical evolution in bilingual literary history
 
 **Chenchen Wang** · University of Chinese Academy of Sciences · [ORCID](https://orcid.org/0009-0005-4884-3861)  
-[Replication archive](https://github.com/chengqing198-lang/literary-syntactic-genomes-replication) · v1.0.0 · 29 December 2026 · MIT
+[Replication archive](https://github.com/chengqing198-lang/literary-syntactic-genomes-replication) · v1.1.0 · 29 December 2026 · MIT
 
 English narrators wrote shorter sentences over time, yet authors’ grammatical profiles diverged after 1914. Thirteen authors appeared on both sides of that divide. Changes in the writers represented accounted for most of the shift in cadence. Across the Chinese collection, classical particles declined earlier than the largest changes in modifier placement. Chapter 80 of *Hongloumeng* falls inside the range observed in 26 comparison works. A change in sentence structure alone cannot establish authorship.
+
+## Quantitative linguistics · v1.1.0
+
+[Preprint](https://doi.org/10.5281/zenodo.25738554) · [Software](https://doi.org/10.5281/zenodo.25741773) · [Companion paper](https://doi.org/10.5281/zenodo.25751816)
+
+The estimated timing of Chinese language change depends on what we measure. In 79 works by 48 authors, the Piotrowski–Altmann scalar curves reach their midpoints in 1880.95 and 1907.99, a 27.04-year gap. The profile midpoints are only 0.71 years apart (1906.76 and 1907.47). Both paired midpoint intervals include zero. The fitted rate ratios are 4.87 and 1.57.
+
+Masked pan-chronic states give positive changes in net English divergence at K = 24, 39 and 48. Across 13 continuing authors, switching synchronic codebooks on the same works produces 13.66 times the mean divergence measured across periods with one shared codebook. Mean English Köhler S-motif length falls by 0.422 per century. Across 154 clusters, masked states improve on the scalar model by 0.186 nats [0.066, 0.307]. The genome improves on motifs by 0.236 [0.153, 0.316].
+
+Run `python -B scripts/reproduce_ql_v1_1.py` to refit M0–M2 from `ql_chinese_progression.csv`. The four unclipped work scores are lex_scalar, syn_ModToStem, lex_F36 and syn_TrackI. Each author receives total weight one. The fit and interval tables include other date cutoffs. The 5,000-draw parameter intervals are supplied estimates. The verifier also recalculates turnover, completion, the time trend and chapter ranks from derived values.
+
+Run `python -B scripts/verify_ql_v1_1.py` for these checks alone. Each row of the held-out table gives cluster mean losses for scalar, motifs, genome, fused and unsup. Positive gains equal baseline loss minus candidate loss. The verifier resamples the five columns together 10,000 times (seed 20261229) and reports percentile 95% intervals. It checks recorded fold drift and distinct training-set counts. It does not retrain the masked codebooks. The full verification command runs these checks alongside the original analyses.
 
 ## 中文简介
 
@@ -86,6 +98,6 @@ Completion projects the middle epoch onto the axis between the first and last ep
 
 ## Witness provenance and citation
 
-Use the Record field to locate [Project Gutenberg](https://www.gutenberg.org/) editions by ebook number and [Chinese Wikisource](https://zh.wikisource.org/) pages by title. The manifest records the processed text hashes. Live editions may change. The repository distributes derived measurements. Source texts remain subject to their respective terms and local copyright rules.
+Use the Record field to locate [Project Gutenberg](https://www.gutenberg.org/) editions by ebook number and the Wikimedia Chinese digital library pages by title. The manifest records the processed text hashes. Live editions may change. The repository distributes derived measurements. Source texts remain subject to their respective terms and local copyright rules.
 
 For optional extraction, place matching UTF-8 witnesses at their manifest paths under `corpus/`. Chinese extraction additionally requires OpenCC with the t2s configuration. For example, `python -B scripts/extract_witness_features.py pg70841` verifies the witness hash and writes a unit archive under `reproduced/units/`. See [CITATION.cff](CITATION.cff) for attribution and [LICENSE](LICENSE) for software reuse.

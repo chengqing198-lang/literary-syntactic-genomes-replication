@@ -3,7 +3,7 @@
   "upload_type": "software",
   "access_right": "open",
   "license": "MIT",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "publication_date": "2026-12-29",
   "creators": [
     {
@@ -12,7 +12,7 @@
       "orcid": "0009-0005-4884-3861"
     }
   ],
-  "description": "Literary revolutions often take their names from changes in the words writers choose. Yet a new vocabulary can leave much of a sentence intact. Word counts mix the narrator’s choices with characters’ speech and obscure whether established authors changed course or new writers took their place. We separated quoted speech and function words from local grammatical patterns across 354 works by 154 author clusters. Our syntactic genomes record adjacent grammatical categories without retaining the identities of content words. In Anglophone fiction (1719–1928), the estimated trend in narrative sentence length was -12.22 words per century, with no detectable step in 1914. After 1914, net divergence between authors rose by +0.359 × 10⁻³. Cohort turnover accounted for 93.81% of the shift in narrative cadence. In a post-2022 scientific prose benchmark, changes within authors accounted for 88.27% of the cadence shift toward more homogeneous writing. Chinese prose (1522–1940) separated lexical reform from grammatical change. Late-Qing completion estimates for classical particle decline and grammatical restructuring were 65.76% versus 26.61%. Modifier-to-stem transitions rose from 2.04% to 6.84%, chiefly in May Fourth prose. In Dream of the Red Chamber, the shift after chapter 80 fell within the reference envelope of 26 multi-chapter works. Literary revolutions can thus bring new writers and a wider range of sentence patterns into print without a sudden change across individual careers.",
+  "description": "Literary revolutions often take their names from changes in the words writers choose. Yet a new vocabulary can leave much of a sentence intact. Word counts mix the narrator’s choices with characters’ speech and obscure whether established authors changed course or new writers took their place. We separated quoted speech and function words from local grammatical patterns across 354 works by 154 author clusters. Our syntactic genomes record adjacent grammatical categories without retaining the identities of content words. In Anglophone fiction (1719–1928), the estimated trend in narrative sentence length was -12.22 words per century, with no detectable step in 1914. After 1914, net divergence between authors rose by +0.359 × 10⁻³. Cohort turnover accounted for 93.81% of the shift in narrative cadence. In a post-2022 scientific prose benchmark, changes within authors accounted for 88.27% of the cadence shift toward more homogeneous writing. Chinese prose (1522–1940) separated lexical reform from grammatical change. Late-Qing completion estimates for classical particle decline and grammatical restructuring were 65.76% versus 26.61%. Modifier-to-stem transitions rose from 2.04% to 6.84%, chiefly in May Fourth prose. In Dream of the Red Chamber, the shift after chapter 80 fell within the reference envelope of 26 multi-chapter works. Literary revolutions can thus bring new writers and a wider range of sentence patterns into print without a sudden change across individual careers.\n\nThe estimated timing of Chinese language change depends on what we measure. In 79 works by 48 authors, the Piotrowski–Altmann scalar curves reach their midpoints in 1880.95 and 1907.99, a 27.04-year gap. The profile midpoints are only 0.71 years apart (1906.76 and 1907.47). Both paired midpoint intervals include zero. The fitted rate ratios are 4.87 and 1.57.\n\nMasked pan-chronic states give positive changes in net English divergence at K = 24, 39 and 48. Across 13 continuing authors, switching synchronic codebooks on the same works produces 13.66 times the mean divergence measured across periods with one shared codebook. Mean English Köhler S-motif length falls by 0.422 per century. Across 154 clusters, masked states improve on the scalar model by 0.186 nats [0.066, 0.307]. The genome improves on motifs by 0.236 [0.153, 0.316].",
   "keywords": [
     "literary history",
     "syntactic change",
@@ -20,5 +20,24 @@
     "cohort turnover",
     "Chinese vernacular",
     "cultural evolution"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.25738554",
+      "scheme": "doi",
+      "relation": "isSupplementTo",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "10.5281/zenodo.25751816",
+      "scheme": "doi",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://github.com/chengqing198-lang/literary-syntactic-genomes-replication",
+      "scheme": "url",
+      "relation": "isIdenticalTo"
+    }
   ]
 }
